@@ -1,0 +1,51 @@
+#EXTM3U
+
+#INFOS FILMES ADULTOS
+#EXTINF:-1,Deadpool 3 - Ação/Comédia
+https://https://www.youtube.com/watch?v=8O5a-81J16I/stream/deadpool-3
+#EXTINF:-1,Avatar 3 - Ficção Científica/Aventura
+https://example.com/stream/avatar-3
+#EXTINF:-1,Guardians of the Galaxy Vol. 4 - Ação/Aventura
+https://example.com/stream/guardians-of-the-galaxy-4
+#EXTINF:-1,The Flash 2 - Ação/Suspense
+https://example.com/stream/the-flash-2
+#EXTINF:-1,The Naked Gun (2025) - Comédia
+https://example.com/stream/the-naked-gun-2025
+
+#INFOS FILMES INFANTIS
+#EXTINF:-1,The Super Mario Movie 2 - Infantil/Aventura
+https://example.com/stream/super-mario-2
+#EXTINF:-1,LEGO Batman 3 - Infantil/Aventura/Comédia
+https://example.com/stream/lego-batman-3
+#EXTINF:-1,Paw Patrol: The Movie 2 - Infantil/Aventura
+https://example.com/stream/paw-patrol-2
+
+#INFOS FILMES TERROR
+#EXTINF:-1,Insidious: Chapter 6 - Terror/Suspense
+https://example.com/stream/insidious-6
+#EXTINF:-1,The Nun 3 - Terror
+https://example.com/stream/the-nun-3
+#EXTINF:-1,Final Destination 6 - Terror/Suspense
+https://example.com/stream/final-destination-6
+
+#INFOS SÉRIES
+#EXTINF:-1,Stranger Things - Temporada 5 - Suspense/Ficção
+https://example.com/stream/stranger-things-5
+#EXTINF:-1,The Mandalorian - Temporada 4 - Ação/Aventura
+https://example.com/stream/the-mandalorian-4
+#EXTINF:-1,The Witcher - Temporada 3 - Ação/Fantasia
+https://example.com/stream/the-witcher-3
+#EXTINF:-1,Wednesday - Temporada 2 - Suspense/Comédia
+https://example.com/stream/wednesday-2
+#EXTINF:-1,Arcane - Temporada 3 - Aventura/Fantasia
+https://example.com/stream/arcane-3
+
+#INFOS OUTROS GÊNEROS
+#EXTINF:-1,John Wick 5 - Ação/Suspense
+https://example.com/stream/john-wick-5
+#EXTINF:-1,Scooby-Doo: Mystery Inc. 2 - Infantil/Comédia
+https://example.com/stream/scooby-doo-2
+#EXTINF:-1,Haunted Mansion - Terror/Comédia
+https://example.com/stream/haunted-mansion
+#EXTINF:-1,Black Panther: Wakanda Forever 2 - Ação/Aventura
+https://example.com/stream/black-panther-2
